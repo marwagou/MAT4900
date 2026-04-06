@@ -119,7 +119,7 @@ def plot_simulation(history, nash_states):
     plt.tight_layout(rect=[0, 0.03, 1, 0.95])
     
     # Save the file locally
-    filename = "stochastic_dynamics.png"
+    filename = "Stochastic_Markov_Chain_Dynamics.png"
     plt.savefig(filename, dpi=200, bbox_inches='tight')
     
 def plot_moving_average(history, nash_states):
@@ -141,7 +141,7 @@ def plot_moving_average(history, nash_states):
     plt.ylabel("Average Number of Drivers")
     plt.legend()
     plt.grid(True, alpha=0.3)
-    plt.savefig("convergence_averages.png")
+    plt.savefig("Convergence_of_Average_Driver_Distribution.png")
     
 def plot_population_heatmap(history, nash_states):
     """
@@ -214,7 +214,7 @@ def plot_population_heatmap(history, nash_states):
 
     # Save and show
     plt.tight_layout()
-    filename = "driver_population_heatmap.png"
+    filename = "Joint_Probability_Heatmap.png"
     plt.savefig(filename, dpi=180)
     
 def plot_beta_comparison():
@@ -240,7 +240,7 @@ def plot_beta_comparison():
     fig.suptitle('Influence of Parameter β on Dynamics\n(N=6, 3 zones)',
                  fontsize=13, fontweight='bold')
     plt.tight_layout()
-    filename = "beta_comparison.png"
+    filename = "Influence_of_Parameter_Beta_on_Dynamic.png"
     plt.savefig(filename, dpi=180)
     
 def plot_stationary():
@@ -276,7 +276,7 @@ def plot_stationary():
     ax.legend(handles=legend_elements, fontsize=11)
 
     plt.tight_layout()
-    filename = "stationary_distribution.png"
+    filename = "Markov_Chain_Stationary_Distribution.png"
     plt.savefig(filename, dpi=180)
     
 def plot_payoff_evolution():
@@ -301,7 +301,7 @@ def plot_payoff_evolution():
     ax.legend(fontsize=11)
     ax.grid(True, alpha=0.3)
     plt.tight_layout()
-    plt.savefig('payoff_evolution.png', dpi=150, bbox_inches='tight')
+    plt.savefig('Evolution_of_Payoffs_per_Zone.png', dpi=150, bbox_inches='tight')
     
 def plot_sensitivity():
     """Scenario 4: Sensitivity to demand structure."""
@@ -332,7 +332,7 @@ def plot_sensitivity():
     fig.suptitle('Sensitivity Analysis: Impact of Demand Structure\n(N=6, β=2)',
                  fontsize=13, fontweight='bold')
     plt.tight_layout()
-    plt.savefig('sensitivity_comparison.png', dpi=150, bbox_inches='tight')
+    plt.savefig('Sensitivity_Analysis.png', dpi=150, bbox_inches='tight')
     
 if __name__ == "__main__":
     print(" STRATEGIC DRIVER DYNAMICS SIMULATION")
